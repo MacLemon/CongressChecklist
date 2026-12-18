@@ -105,6 +105,7 @@ Stuff that you're not allowed to bring on a plane or otherwise need to send via 
 ### Items *only* allowed to be carried *on your body*, but *neither* in checked in luggage nor hand luggage
 
 - Small lighters (one per person)
+- Power banks (rechargeable battery packs), for some airlines
 
 ## 🎒 Things to pack
 
@@ -194,6 +195,9 @@ Event and location related emergency information is in a separate document for t
   - Cleaning cloth
 - Oropax or other things to plug into your ears for a good “night”'s sleep.
 - Hair dryer (in case your place/hotel doesn't supply one, or you have cool ideas to use it for hacking)
+- Hand disinfectant, yet always wash your hands
+- Anti lice spray
+- Lice shampoo
 
 ### Cosmetics
 
@@ -216,14 +220,9 @@ Event and location related emergency information is in a separate document for t
 
 Check the expiry date of the meds you bring.
 
-#### Personal Hygiene ####
-
-- Hand disinfectant, yet always wash your hands
-- Anti lice spray
-- Lice shampoo
-
 #### Generic medication
 
+- Note that some meds that may be OTC elsewhere are by prescription only in Germany, such as melatonin -- make sure you pack all that you'll need.
 - Band-aids/adhesive bandages (Pflaster, for your webcam or if a MacBook AirFrisbee hit you)
 - Aspirin (If you partied too long…)
 - Thomapyrin (analgetic)
@@ -236,7 +235,7 @@ Check the expiry date of the meds you bring.
 - Something for your stomach (if you've got a nervous digestive system when under stress, while flying or generally traveling)
 - Camomile tea relieves hyperacidity very well
 - Bepanthen
-- Protective masks (FFP2)
+- Protective masks/respirators (FFP2, KN95)
   - Also, extension hooks for mask straps (aka ear protectors, ear savers, mask clips)
 - Covid-19 test kit (according to recommendation of the event you're visiting)
 
@@ -270,6 +269,7 @@ Come as you are, as a friend.
 - Fancy shoes
 - Your favorite chainmail body armor
 - Scarf
+- Earrings or other jewelry, especially if they light up
 - Swim suit, bikini, trunks (in case your hotel has a pool or you like diving in a ball pit)
 - Evening gown
 - Cosplay is welcome
@@ -326,7 +326,7 @@ For travelling abroad there is a handy [World map showing the spread of plug typ
   - USB/Thunderbolt/USB-C to Ethernet RJ45 adapter, if your device needs one (for example thin notebooks)
 - Mass storage devices (bring some empty ones to fill with data and/or bring your own data and share it!)
 - Tablet computer, iPad, Android tablet, Microsoft surface
-- Kindle
+- eReader
 - An actual book (for those offline blackout moments), see [B.O.O.K.][32]
 
 #### Wireless and HF
