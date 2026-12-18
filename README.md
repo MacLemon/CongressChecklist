@@ -62,7 +62,7 @@ You'll also find a list of all the nice humans who have contributed to this list
 - Close all windows and set all radiator thermostats
 - When bringing credit cards and not living in Germany: call your bank and have them pre-approve payments from Germany. Otherwise, your bank may decline all purchases when they don't know you're traveling and suspect fraud.
 - Stock you pantry/freezer with some food that keeps so you have something to eat when you get home (that doesn't rely on shops/restaurants being open).
-- (optional but recommended) Visit the [congress overview page][53], create account in the [congress wiki][12], [add your projects][13], [find your assembly][14] and join the [39C3 chat][54].
+- (optional but recommended) Visit the [congress overview page][53], create account in the [congress wiki][12], [add your projects][13], [find your assembly][14] and join the [40C3 chat][54].
 - (optional but recommended) [Read the Engel Guide][150] and create an account in the [Engelsystem][151].
 - Install one of the Fahrplan apps for Android ([PlayStore][26], [Source][27]) or iOS ([iTunes][28])
 - (optional but recommended) [Pre-order your merch][55] if the event you're visiting offers it
@@ -105,6 +105,7 @@ Stuff that you're not allowed to bring on a plane or otherwise need to send via 
 ### Items *only* allowed to be carried *on your body*, but *neither* in checked in luggage nor hand luggage
 
 - Small lighters (one per person)
+- Power banks (rechargeable battery packs), for some airlines
 
 ## 🎒 Things to pack
 
@@ -194,6 +195,9 @@ Event and location related emergency information is in a separate document for t
   - Cleaning cloth
 - Oropax or other things to plug into your ears for a good “night”'s sleep.
 - Hair dryer (in case your place/hotel doesn't supply one, or you have cool ideas to use it for hacking)
+- Hand disinfectant, yet always wash your hands
+- Anti lice spray
+- Lice shampoo
 
 ### Cosmetics
 
@@ -216,14 +220,9 @@ Event and location related emergency information is in a separate document for t
 
 Check the expiry date of the meds you bring.
 
-#### Personal Hygiene ####
-
-- Hand disinfectant, yet always wash your hands
-- Anti lice spray
-- Lice shampoo
-
 #### Generic medication
 
+- Note that some meds that may be OTC elsewhere are by prescription only in Germany, such as melatonin -- make sure you pack all that you'll need.
 - Band-aids/adhesive bandages (Pflaster, for your webcam or if a MacBook AirFrisbee hit you)
 - Aspirin (If you partied too long…)
 - Thomapyrin (analgetic)
@@ -236,7 +235,7 @@ Check the expiry date of the meds you bring.
 - Something for your stomach (if you've got a nervous digestive system when under stress, while flying or generally traveling)
 - Camomile tea relieves hyperacidity very well
 - Bepanthen
-- Protective masks (FFP2)
+- Protective masks/respirators (FFP2, KN95)
   - Also, extension hooks for mask straps (aka ear protectors, ear savers, mask clips)
 - Covid-19 test kit (according to recommendation of the event you're visiting)
 
@@ -270,6 +269,7 @@ Come as you are, as a friend.
 - Fancy shoes
 - Your favorite chainmail body armor
 - Scarf
+- Earrings or other jewelry, especially if they light up
 - Swim suit, bikini, trunks (in case your hotel has a pool or you like diving in a ball pit)
 - Evening gown
 - Cosplay is welcome
@@ -326,7 +326,7 @@ For travelling abroad there is a handy [World map showing the spread of plug typ
   - USB/Thunderbolt/USB-C to Ethernet RJ45 adapter, if your device needs one (for example thin notebooks)
 - Mass storage devices (bring some empty ones to fill with data and/or bring your own data and share it!)
 - Tablet computer, iPad, Android tablet, Microsoft surface
-- Kindle
+- eReader
 - An actual book (for those offline blackout moments), see [B.O.O.K.][32]
 
 #### Wireless and HF
@@ -810,15 +810,15 @@ These people have contributed to improve this list for everyone (in no particula
 [9]:https://github.com/sshuttle/sshuttle
 [10]:https://www.blau.de/
 [11]:https://en.wikipedia.org/wiki/Sim_card#Formats "SIM card formats"
-[12]:https://events.ccc.de/congress/2025/infos/startpage.html
-[13]:https://events.ccc.de/congress/2025/hub/en/project/list
-[14]:https://events.ccc.de/congress/2025/hub/en/assembly/list
+[12]:https://events.ccc.de/congress/2026/infos/startpage.html
+[13]:https://events.ccc.de/congress/2026/hub/en/project/list
+[14]:https://events.ccc.de/congress/2026/hub/en/assembly/list
 [15]:https://bettercrypto.org/ "Better Crypto"
 [16]:https://openvpn.net/ "OpenVPN"
 [17]:http://code.kryo.se/iodine/ "iodine"
 [18]:http://openssh.org/ "OpenSSH"
 [19]:https://www.torproject.org/ "Tor Project"
-[20]:https://events.ccc.de/congress/2025/hub/en/schedule
+[20]:https://events.ccc.de/congress/2026/hub/en/schedule
 [21]:https://www.organspende-info.de
 [22]:https://f-droid.org/de/packages/eu.faircode.netguard/
 [24]:https://wifipineapple.com/ "WiFi Pineapple"
@@ -835,7 +835,7 @@ These people have contributed to improve this list for everyone (in no particula
 [35]:https://www.darc.de/der-club/referate/ausland/english-version/ "Bundesverband für Amateurfunk in Deutschland - License information for non-germans"
 [37]:https://de.wikipedia.org/wiki/Datenklo "CCC Datenklo - Akustik Koppler"
 [38]:https://cert.ccc.de/ "C3 CERT"
-[39]:https://events.ccc.de/congress/2025/hub/en/assembly/detail/coffeenerds
+[39]:https://events.ccc.de/congress/2026/hub/en/assembly/detail/coffeenerds
 [40]:https://www.worldstandards.eu/electricity/spread-plug-types-map/ "World map showing the spread of plug types"
 [41]:https://www.bahn.de/bahnbusiness/faq/muss-ich-mich-zu-meinem-online-ticket-im-zug-zusaetzlich-ausweisen "Deutsche Bahn: Muss ich mich zu meinem Online-Ticket im Zug zusätzlich ausweisen?"
 [42]:http://travel.stackexchange.com/questions/55409/what-is-the-hotel-room-card-slot-inside-the-room-for
@@ -848,9 +848,9 @@ These people have contributed to improve this list for everyone (in no particula
 [50]:https://pads.c3w.at/pad/#/2/pad/edit/-MsZU1EAGE5+5fxDfxqlG6He/ "USB-C Cable Matrix Pad"
 [51]:https://www.umweltbundesamt.de/en/topics/air/particulate-matter-pm10/low-emission-zones-in-germany "Environmental Zone Info for Germany"
 [52]:https://card10.badge.events.ccc.de "CCC Card10 Badge"
-[53]:https://events.ccc.de/congress/2025/infos/startpage.html
-[54]:https://matrix.to/#/#39c3:events.ccc.de
-[55]:https://tickets.events.ccc.de/39c3-merch/
+[53]:https://events.ccc.de/congress/2026/infos/startpage.html
+[54]:https://matrix.to/#/#40c3:events.ccc.de
+[55]:https://tickets.events.ccc.de/40c3-merch/
 [56]:https://flow3r.garden/
 
 [100]:https://twitter.com/Astarioth
